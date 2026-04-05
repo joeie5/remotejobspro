@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+feedparser
+playwright
+supabase
+python-dotenv
+google-generativeai
+lxml
+pyyaml

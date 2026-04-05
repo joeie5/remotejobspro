@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saved Jobs | The Executive Remote</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-highest": "#e1e3e4",
+                      "on-surface-variant": "#414754",
+                      "on-surface": "#191c1d",
+                      "primary": "#006672",
+                      "surface-container-lowest": "#ffffff",
+                      "on-background": "#191c1d",
+                      "secondary-container": "#959efd",
+                      "on-secondary-fixed": "#000767",
+                      "surface-dim": "#d9dadb",
+                      "secondary-fixed-dim": "#bdc2ff",
+                      "on-tertiary-container": "#fbfdff",
+                      "tertiary-fixed": "#cfe6f2",
+                      "secondary-fixed": "#e0e0ff",
+                      "background": "#f8f9fa",
+                      "surface-tint": "#006875",
+                      "surface-bright": "#f8f9fa",
+                      "on-primary-container": "#f7feff",
+                      "inverse-on-surface": "#f0f1f2",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#b4cad6",
+                      "primary-fixed": "#9cf0ff",
+                      "on-error": "#ffffff",
+                      "surface-container": "#edeeef",
+                      "surface": "#f8f9fa",
+                      "surface-container-low": "#f3f4f5",
+                      "on-tertiary-fixed-variant": "#354a53",
+                      "on-tertiary-fixed": "#071e27",
+                      "on-tertiary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "outline-variant": "#c1c6d7",
+                      "inverse-surface": "#2e3132",
+                      "inverse-primary": "#00daf3",
+                      "on-secondary-fixed-variant": "#343d96",
+                      "tertiary": "#4a5f69",
+                      "primary-fixed-dim": "#00daf3",
+                      "secondary": "#4c56af",
+                      "on-primary-fixed": "#001f24",
+                      "on-secondary-container": "#27308a",
+                      "primary-container": "#008190",
+                      "on-primary-fixed-variant": "#004f58",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#627882",
+                      "outline": "#717786",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e1e3e4",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#e7e8e9"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": [
+                              "Manrope"
+                      ],
+                      "body": [
+                              "Inter"
+                      ],
+                      "label": [
+                              "Inter"
+                      ]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .frosted-glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .deep-midnight {
+            background-color: #020617; /* Solid deep midnight navy */
+        }
+        .electric-blue-gradient {
+            background: linear-gradient(135deg, #00daf3 0%, #008190 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="deep-midnight text-slate-100 font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl flex items-center justify-between px-6 py-4 w-full shadow-sm dark:shadow-none">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-slate-200">
+<img alt="Executive Profile Picture" class="w-full h-full object-cover" data-alt="close-up of a professional male executive in a tailored charcoal suit with a soft confident smile, neutral professional background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCijDHwzNvTFHpXvFCz481w8FY1sTCa6Mw2satcwTFrx_6rtxTCk_jkH6g7A21kvvY7gWzEEAUIoVI6t9lzQuRiKDNTRM8XN9VQYrVsA2JwBT7J0x_M1d-qCW0oMy50Y643B_J0hQj5lm-fB4xkEkdrWYty2wZeq-OawyS2MGQt4HRq-RnJmuA_CrZ9ghTBBL8oQCgMr3EFtBWeLj1V875rrLlQJgrx1PZo71oIjd0Z7wyU18PXxuKap3SakK9YEaTP4pKaVANUWbI"/>
+</div>
+<span class="font-['Manrope'] font-extrabold text-xl tracking-tighter text-slate-900 dark:text-slate-100">The Executive Remote</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity cursor-pointer">notifications</span>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-5xl mx-auto">
+<!-- Search and Filter Header -->
+<div class="flex flex-col md:flex-row gap-4 mb-10 items-end">
+<div class="w-full">
+<h1 class="font-headline font-extrabold text-4xl tracking-tight mb-6 text-white">Saved Jobs</h1>
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full pl-12 pr-4 py-4 rounded-xl bg-white/10 border-none text-white placeholder-slate-400 focus:ring-2 focus:ring-primary-fixed-dim transition-all" placeholder="Search your saved opportunities..." type="text"/>
+</div>
+</div>
+<button class="flex items-center gap-2 px-6 py-4 electric-blue-gradient rounded-xl font-bold text-on-primary-fixed-variant hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined">tune</span>
+                Filter
+            </button>
+</div>
+<!-- Job Feed (Asymmetrical Layout / Bento Grid style) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Job Card 1: Large Featured -->
+<div class="md:col-span-8 frosted-glass rounded-3xl p-8 relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-secondary-fixed-dim"></div>
+<div class="flex justify-between items-start mb-6">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl text-primary-fixed-dim">cloud</span>
+</div>
+<div>
+<span class="font-label text-[11px] uppercase tracking-widest font-semibold text-slate-400 block mb-1">REMOTE • FULL-TIME</span>
+<h2 class="font-headline font-bold text-2xl text-white">Senior Cloud Architect</h2>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</div>
+<p class="text-slate-300 text-sm leading-relaxed mb-6 max-w-2xl">Lead the strategic migration of enterprise workloads to distributed multi-cloud architectures. High-visibility role reporting to the CTO.</p>
+<div class="flex flex-wrap items-center gap-6 mb-8 text-sm">
+<div class="flex items-center gap-2 text-slate-400">
+<span class="material-symbols-outlined text-lg">apartment</span>
+<span>Stellar Systems</span>
+</div>
+<div class="flex items-center gap-2 text-slate-400">
+<span class="material-symbols-outlined text-lg">location_on</span>
+<span>Austin, TX (Remote)</span>
+</div>
+<div class="flex items-center gap-2 text-primary-fixed-dim font-semibold">
+<span class="material-symbols-outlined text-lg">payments</span>
+<span>$210k – $285k</span>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="px-8 py-3 electric-blue-gradient rounded-full font-bold text-on-primary-fixed-variant active:scale-95 transition-all">Quick Apply</button>
+<button class="px-8 py-3 bg-white/5 hover:bg-white/10 rounded-full font-semibold text-white transition-all">Details</button>
+</div>
+</div>
+<!-- Job Card 2: Medium -->
+<div class="md:col-span-4 frosted-glass rounded-3xl p-6 relative overflow-hidden">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl text-secondary-container">inventory_2</span>
+</div>
+<span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</div>
+<span class="font-label text-[10px] uppercase tracking-widest font-semibold text-slate-400 block mb-1">HYBRID • CONTRACT</span>
+<h2 class="font-headline font-bold text-xl text-white mb-4">Director of Product</h2>
+<div class="flex flex-col gap-2 mb-6 text-xs">
+<div class="flex items-center gap-2 text-slate-400">
+<span class="material-symbols-outlined text-base">apartment</span>
+<span>NexGen Fintech</span>
+</div>
+<div class="flex items-center gap-2 text-primary-fixed-dim font-semibold">
+<span class="material-symbols-outlined text-base">payments</span>
+<span>$180k – $230k</span>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full py-3 electric-blue-gradient rounded-xl font-bold text-on-primary-fixed-variant active:scale-95 transition-all">Quick Apply</button>
+<button class="w-full py-3 bg-white/5 hover:bg-white/10 rounded-xl font-semibold text-white text-center transition-all text-sm">View Details</button>
+</div>
+</div>
+<!-- Job Card 3: Medium -->
+<div class="md:col-span-4 frosted-glass rounded-3xl p-6 relative overflow-hidden">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl text-tertiary-fixed">analytics</span>
+</div>
+<span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</div>
+<span class="font-label text-[10px] uppercase tracking-widest font-semibold text-slate-400 block mb-1">REMOTE • PERMANENT</span>
+<h2 class="font-headline font-bold text-xl text-white mb-4">Lead Data Scientist</h2>
+<div class="flex flex-col gap-2 mb-6 text-xs">
+<div class="flex items-center gap-2 text-slate-400">
+<span class="material-symbols-outlined text-base">apartment</span>
+<span>BioQuant AI</span>
+</div>
+<div class="flex items-center gap-2 text-primary-fixed-dim font-semibold">
+<span class="material-symbols-outlined text-base">payments</span>
+<span>$195k – $250k</span>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full py-3 electric-blue-gradient rounded-xl font-bold text-on-primary-fixed-variant active:scale-95 transition-all">Quick Apply</button>
+<button class="w-full py-3 bg-white/5 hover:bg-white/10 rounded-xl font-semibold text-white text-center transition-all text-sm">View Details</button>
+</div>
+</div>
+<!-- Job Card 4: Wide -->
+<div class="md:col-span-8 frosted-glass rounded-3xl p-8 relative overflow-hidden group">
+<div class="flex justify-between items-start mb-6">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl text-secondary-container">security</span>
+</div>
+<div>
+<span class="font-label text-[11px] uppercase tracking-widest font-semibold text-slate-400 block mb-1">GLOBAL • LEADERSHIP</span>
+<h2 class="font-headline font-bold text-2xl text-white">VP of Information Security</h2>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</div>
+<div class="flex flex-wrap items-center gap-6 mb-8 text-sm">
+<div class="flex items-center gap-2 text-slate-400">
+<span class="material-symbols-outlined text-lg">apartment</span>
+<span>Guardian Trust</span>
+</div>
+<div class="flex items-center gap-2 text-primary-fixed-dim font-semibold">
+<span class="material-symbols-outlined text-lg">payments</span>
+<span>$240k – $320k</span>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="px-8 py-3 electric-blue-gradient rounded-full font-bold text-on-primary-fixed-variant active:scale-95 transition-all">Quick Apply</button>
+<button class="px-8 py-3 bg-white/5 hover:bg-white/10 rounded-full font-semibold text-white transition-all">Details</button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-2xl z-50 rounded-t-[1.5rem] shadow-[0_-8px_24px_rgba(0,0,0,0.06)]">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-cyan-500 dark:hover:text-cyan-200 transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="font-['Inter'] text-[11px] uppercase tracking-widest font-semibold mt-1">Jobs</span>
+</a>
+<!-- ACTIVE TAB: Saved -->
+<a class="flex flex-col items-center justify-center bg-cyan-100/50 dark:bg-cyan-900/30 text-cyan-700 dark:text-cyan-300 rounded-2xl px-5 py-2 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+<span class="font-['Inter'] text-[11px] uppercase tracking-widest font-semibold mt-1">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-cyan-500 dark:hover:text-cyan-200 transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[11px] uppercase tracking-widest font-semibold mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

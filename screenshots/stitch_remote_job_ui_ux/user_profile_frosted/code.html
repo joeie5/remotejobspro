@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#e1e3e4",
+                    "on-surface-variant": "#414754",
+                    "on-surface": "#191c1d",
+                    "primary": "#006672",
+                    "surface-container-lowest": "#ffffff",
+                    "on-background": "#191c1d",
+                    "secondary-container": "#959efd",
+                    "on-secondary-fixed": "#000767",
+                    "surface-dim": "#d9dadb",
+                    "secondary-fixed-dim": "#bdc2ff",
+                    "on-tertiary-container": "#fbfdff",
+                    "tertiary-fixed": "#cfe6f2",
+                    "secondary-fixed": "#e0e0ff",
+                    "background": "#f8f9fa",
+                    "surface-tint": "#006875",
+                    "surface-bright": "#f8f9fa",
+                    "on-primary-container": "#f7feff",
+                    "inverse-on-surface": "#f0f1f2",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#b4cad6",
+                    "primary-fixed": "#9cf0ff",
+                    "on-error": "#ffffff",
+                    "surface-container": "#edeeef",
+                    "surface": "#f8f9fa",
+                    "surface-container-low": "#f3f4f5",
+                    "on-tertiary-fixed-variant": "#354a53",
+                    "on-tertiary-fixed": "#071e27",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#c1c6d7",
+                    "inverse-surface": "#2e3132",
+                    "inverse-primary": "#00daf3",
+                    "on-secondary-fixed-variant": "#343d96",
+                    "tertiary": "#4a5f69",
+                    "primary-fixed-dim": "#00daf3",
+                    "secondary": "#4c56af",
+                    "on-primary-fixed": "#001f24",
+                    "on-secondary-container": "#27308a",
+                    "primary-container": "#008190",
+                    "on-primary-fixed-variant": "#004f58",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#627882",
+                    "outline": "#717786",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e1e3e4",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e7e8e9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": [
+                            "Manrope"
+                    ],
+                    "body": [
+                            "Inter"
+                    ],
+                    "label": [
+                            "Inter"
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#020617] text-white font-body min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm dark:shadow-none flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-slate-200">
+<img alt="Executive Profile Picture" class="w-full h-full object-cover" data-alt="close-up portrait of a professional man in his late 30s with a confident expression, soft office lighting background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRs0APTL554W-pTzSUjBVYsmR-HzTjE9_Ntnaarg9RV7ZeUasT9mlKK-9jBltd9EYXxndD37YjuZbB2Ygc6FJZeAh-YfSyup2NDN7L50FRFcg0Xb47pA5U7vc07SyZdUZjtMihsXY4VFeKYfS3DJAAGT2iUGKU73DVWaWpcS_inB7lastmrAF9Tj7QUALgcoO45gB-NM3Hb0gswztG_S8GivoH-t708Tl57USk9rpRegaK6_zA0jkGaH7gpnJ7kvBM8xb_g-VkzTE"/>
+</div>
+<span class="font-['Manrope'] font-extrabold text-xl tracking-tighter text-slate-900 dark:text-slate-100">The Executive Remote</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<span class="font-['Manrope'] font-bold tracking-tight text-lg text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity cursor-pointer">Jobs</span>
+<span class="font-['Manrope'] font-bold tracking-tight text-lg text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity cursor-pointer">Saved</span>
+<span class="font-['Manrope'] font-bold tracking-tight text-lg text-cyan-600 dark:text-cyan-400 hover:opacity-80 transition-opacity cursor-pointer">Profile</span>
+</nav>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto space-y-8">
+<!-- Profile Header Section -->
+<section class="flex flex-col items-center text-center space-y-4">
+<div class="relative">
+<div class="w-32 h-32 rounded-full p-1 bg-gradient-to-tr from-cyan-400 to-blue-600">
+<div class="w-full h-full rounded-full overflow-hidden border-4 border-[#020617]">
+<img alt="Julian Vesper" class="w-full h-full object-cover" data-alt="professional headshot of a senior product architect, sharp facial features, blurred modern office background with blue accent lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI3zO2n5DdI8Byueyw9hp8d6c7SXo1_C1j1mmz4izgpEdh3WxWgQnxzCWNgT_LkwqjB7GHgv_FHH8TgWHmQJBbfbDnaRvqf-ZMTw_e67vpqQkk1VG2DuPk54B0w8MsY_7R7FvvQCAs5GfP8k01F3f6JavJkoJAZSfrMbPz-56eed8UvuxKDrxLhXgfVVhTi1sLA2FdNs0qsPlnGm9CZQQJsC4xTfNpL3dWZYTtpjQ1iAEr67DPvfUJjydXK3Mi-fIk3qgL6yS8EK0"/>
+</div>
+</div>
+<div class="absolute bottom-1 right-1 bg-cyan-500 text-white p-1.5 rounded-full border-2 border-[#020617]">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="space-y-1">
+<h1 class="font-headline font-extrabold text-3xl tracking-tight text-white">Julian Vesper</h1>
+<p class="text-slate-400 font-medium tracking-wide text-sm uppercase">Senior Product Architect</p>
+</div>
+</section>
+<!-- Elite Member Card (Asymmetric Layout Component) -->
+<div class="glass-card rounded-[2rem] p-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-cyan-500/10 rounded-full blur-3xl -mr-16 -mt-16"></div>
+<div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="space-y-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-cyan-400" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="font-headline font-bold text-xl text-white">Elite Member Status</span>
+</div>
+<p class="text-slate-300 max-w-md leading-relaxed">You have early access to Tier-1 executive roles and direct concierge support for your career transitions.</p>
+</div>
+<button class="bg-[#00daf3] hover:bg-cyan-400 text-[#001f24] font-headline font-bold py-4 px-8 rounded-full transition-all active:scale-95 shadow-lg shadow-cyan-500/20 whitespace-nowrap">
+                    Manage Subscription
+                </button>
+</div>
+</div>
+<!-- Two Column Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Quick Stats -->
+<div class="glass-card rounded-[2rem] p-6 space-y-6">
+<h3 class="font-headline font-bold text-lg px-2">Application Pulse</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white/5 rounded-2xl p-4 flex flex-col gap-1">
+<span class="text-slate-400 text-xs font-semibold uppercase tracking-wider">Applied</span>
+<span class="text-2xl font-headline font-extrabold text-white">24</span>
+</div>
+<div class="bg-white/5 rounded-2xl p-4 flex flex-col gap-1">
+<span class="text-slate-400 text-xs font-semibold uppercase tracking-wider">Interviews</span>
+<span class="text-2xl font-headline font-extrabold text-cyan-400">4</span>
+</div>
+</div>
+</div>
+<!-- Profile Completion -->
+<div class="glass-card rounded-[2rem] p-6 space-y-6">
+<div class="flex justify-between items-center px-2">
+<h3 class="font-headline font-bold text-lg">Profile Strength</h3>
+<span class="text-cyan-400 font-bold">85%</span>
+</div>
+<div class="w-full bg-white/10 h-3 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-cyan-500 to-blue-500 h-full w-[85%] rounded-full"></div>
+</div>
+<p class="text-slate-400 text-sm px-2 italic">Add a portfolio link to reach 100%.</p>
+</div>
+<!-- Recent Activity Feed (Spans Full Width on Small, Half on Large) -->
+<div class="md:col-span-2 glass-card rounded-[2rem] p-8 space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="font-headline font-bold text-xl">Recent Activity</h3>
+<button class="text-cyan-400 text-sm font-bold hover:underline">View All</button>
+</div>
+<div class="space-y-4">
+<!-- Activity Item 1 -->
+<div class="flex items-start gap-4 p-4 rounded-2xl hover:bg-white/5 transition-colors group">
+<div class="w-12 h-12 rounded-xl bg-cyan-500/20 flex items-center justify-center text-cyan-400 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">work</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-white">Applied to Principal Design Architect</h4>
+<span class="text-slate-500 text-xs">2h ago</span>
+</div>
+<p class="text-slate-400 text-sm">Metropolis Global • San Francisco (Remote)</p>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-start gap-4 p-4 rounded-2xl hover:bg-white/5 transition-colors group">
+<div class="w-12 h-12 rounded-xl bg-purple-500/20 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">visibility</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-white">Profile viewed by hiring manager</h4>
+<span class="text-slate-500 text-xs">Yesterday</span>
+</div>
+<p class="text-slate-400 text-sm">Quantum Systems Research</p>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex items-start gap-4 p-4 rounded-2xl hover:bg-white/5 transition-colors group">
+<div class="w-12 h-12 rounded-xl bg-yellow-500/20 flex items-center justify-center text-yellow-400 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">bookmark</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-white">Saved 'Head of Product' listing</h4>
+<span class="text-slate-500 text-xs">3 days ago</span>
+</div>
+<p class="text-slate-400 text-sm">Fintech Flow • London (Remote)</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sign Out Action -->
+<div class="flex justify-center pt-4">
+<button class="flex items-center gap-2 text-slate-400 hover:text-error transition-colors px-6 py-3 rounded-xl hover:bg-error/10">
+<span class="material-symbols-outlined text-xl">logout</span>
+<span class="font-headline font-bold">Sign Out</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-2xl shadow-[0_-8px_24px_rgba(0,0,0,0.06)] z-50 rounded-t-[1.5rem] md:hidden">
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-cyan-500 dark:hover:text-cyan-200 transition-colors active:scale-90 transition-all duration-200 cursor-pointer">
+<span class="material-symbols-outlined">work</span>
+<span class="font-['Inter'] text-[11px] uppercase tracking-widest font-semibold">Jobs</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-cyan-500 dark:hover:text-cyan-200 transition-colors active:scale-90 transition-all duration-200 cursor-pointer">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="font-['Inter'] text-[11px] uppercase tracking-widest font-semibold">Saved</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-cyan-100/50 dark:bg-cyan-900/30 text-cyan-700 dark:text-cyan-300 rounded-2xl px-5 py-2 active:scale-90 transition-all duration-200 cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Inter'] text-[11px] uppercase tracking-widest font-semibold">Profile</span>
+</div>
+</nav>
+</body></html>

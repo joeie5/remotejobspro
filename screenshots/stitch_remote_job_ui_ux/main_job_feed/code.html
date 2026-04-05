@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Executive Remote - Premium Job Feed</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#f7feff",
+                    "tertiary": "#4a5f69",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container-high": "#e7e8e9",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#2e3132",
+                    "on-surface-variant": "#414754",
+                    "on-secondary-fixed-variant": "#343d96",
+                    "on-secondary-container": "#27308a",
+                    "surface-container-highest": "#e1e3e4",
+                    "on-tertiary-fixed": "#071e27",
+                    "surface-tint": "#006875",
+                    "secondary-fixed": "#e0e0ff",
+                    "secondary": "#4c56af",
+                    "on-background": "#191c1d",
+                    "inverse-primary": "#00daf3",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#f8f9fa",
+                    "background": "#f8f9fa",
+                    "surface-dim": "#d9dadb",
+                    "tertiary-fixed-dim": "#b4cad6",
+                    "surface": "#f8f9fa",
+                    "tertiary-fixed": "#cfe6f2",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#001f24",
+                    "inverse-on-surface": "#f0f1f2",
+                    "outline": "#717786",
+                    "on-tertiary-container": "#fbfdff",
+                    "on-primary-fixed-variant": "#004f58",
+                    "primary": "#006672",
+                    "on-secondary-fixed": "#000767",
+                    "surface-variant": "#e1e3e4",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed-variant": "#354a53",
+                    "on-surface": "#191c1d",
+                    "primary-fixed": "#9cf0ff",
+                    "secondary-container": "#959efd",
+                    "secondary-fixed-dim": "#bdc2ff",
+                    "surface-container": "#edeeef",
+                    "primary-container": "#008190",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#627882",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#c1c6d7",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#00daf3"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-200 text-cyan-600 dark:text-cyan-400">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="text-xl font-bold tracking-tighter text-slate-900 dark:text-slate-50">EXECUTIVE REMOTE</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary/10">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close up portrait of a professional male executive with a kind smile and sharp suit in high key studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs5fh_qKKbqSGW6iwEigz8Yon1Pr2CGQJtHojcmurMw0C2nFf6Fqxp5NoGS_O-CbXBLrIpP3etXZidXAyrdwqSORNyaGGrj4xGPysNZznZGM0v5Qy3TdfvosapPDeDg5f2_tvQFDE-cOxHAdD2eQO7R0lborM_9tv4Xa_dGjbcqtvWj1oq0jClhyWULbWLKajQT3SqfvajJSATRngghkTdj3twJ9CEgPTU_VGlqKXCoOphX6rZE8W5nDSgHLQ1i4CatGjeJ7_ZINg"/>
+</button>
+</div>
+</header>
+<main class="pt-20 pb-28 px-4 max-w-2xl mx-auto space-y-8">
+<!-- Search & Filter Section -->
+<section class="space-y-4">
+<div class="flex gap-3">
+<div class="relative flex-grow">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest rounded-xl border-none focus:ring-2 focus:ring-primary/20 placeholder:text-outline text-sm font-medium" placeholder="Search titles, companies, or keywords" type="text"/>
+</div>
+<button class="bg-secondary-container text-on-secondary-container px-6 rounded-xl flex items-center justify-center gap-2 hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-xl" data-icon="tune">tune</span>
+<span class="font-semibold text-sm">Filter</span>
+</button>
+</div>
+</section>
+<!-- Premium Ad Section -->
+<section class="relative group">
+<div class="bg-primary-container text-on-primary-container rounded-[2rem] p-8 overflow-hidden relative shadow-xl shadow-primary/10">
+<!-- Abstract Glass Background Elements -->
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary-fixed-dim/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-secondary-fixed/10 rounded-full blur-2xl"></div>
+<div class="relative z-10 space-y-6">
+<div class="flex justify-between items-start">
+<span class="bg-on-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-[10px] font-bold tracking-[0.15em] uppercase">Featured Role</span>
+<button class="text-on-primary-container/60 hover:text-on-primary-container text-[11px] font-medium tracking-tight">Remove Ads</button>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center p-3">
+<img class="w-full h-full object-contain" data-alt="Abstract geometric logo of a technology company with sharp minimalist lines and professional look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIhAybFrjVe96mSqh1qBv7angJUUT3DustgUdU9wCq-OrEz0FxzePIkOa78ABahGaVUlUWevcTTxRnXbLg18xOTqNoFo8t1QNSyIgsqHZ-eFMagm8nRddJMZX3H7fIvE9H-qVGMTn8WrfHaLLDyC49Hbg6o10Br-VUihqEoPybt0pOFZx2mkdAeG9c71rSmGPXpgvGJ4VSxTYZSc2nUGGNJuayZEGGF-xZY49YKydfQ5AlwRtwzEfEHg0Pp81heENy-vtv_Rdobcs"/>
+</div>
+<div>
+<h2 class="text-2xl font-extrabold tracking-tight headline">Head of Design at Linear</h2>
+<p class="text-on-primary-container/80 text-sm font-medium mt-1">Scale the future of issue tracking and craftsmanship.</p>
+</div>
+</div>
+<button class="w-full bg-white text-primary font-bold py-4 rounded-2xl hover:bg-opacity-90 transition-all active:scale-[0.98] shadow-lg shadow-black/5">
+                        View Premium Role
+                    </button>
+</div>
+</div>
+</section>
+<!-- Job List -->
+<section class="space-y-4">
+<div class="flex items-end justify-between px-2">
+<h3 class="text-2xl font-extrabold tracking-tight headline text-on-surface">Recent Openings</h3>
+<span class="text-xs font-bold text-outline uppercase tracking-widest pb-1">428 Results</span>
+</div>
+<div class="space-y-4">
+<!-- Job Card 1 -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 transition-all hover:shadow-xl hover:shadow-black/5 relative border-l-[4px] border-secondary">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-surface-container-low rounded-xl flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern minimalist company logo with corporate branding and clean typography on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC0iWwHwyXUU3PFlQpEUgRCPzQg08m9x5HFG4VZqH8cQTTD0WlAlnfbkjjwqSdkE7-0IMsaiJDPzk1YxkUFSvGngblYL0-WyK1182_27opRQq28vt4Too_ir7qLa4A6Ed-luS4nvKM_svo_4m4JeDJIamAytRmVAtLnPmZhZSgQO7nfZPllMUsuhaDxIGNruUFX3tcXeI5kZXKgTgK7SInPhBby7ckJkCB-98sz-7cOdgbXVEqmNM5aZGZbIjUWZyhMgjFd4mDKVw"/>
+</div>
+<div>
+<h4 class="font-bold text-lg tracking-tight headline leading-tight">Director of Engineering</h4>
+<p class="text-primary font-semibold text-sm">Starlight Systems</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-outline-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="bookmark">bookmark</span>
+</button>
+<button class="p-2 text-outline-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="close">close</span>
+</button>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="bg-surface-container text-outline text-[10px] font-bold px-3 py-1 rounded-full tracking-widest uppercase">REMOTE</span>
+<span class="bg-surface-container text-on-surface text-[10px] font-bold px-3 py-1 rounded-full tracking-widest uppercase">$240k - $310k</span>
+<span class="text-outline text-[10px] font-bold px-3 py-1 tracking-widest uppercase ml-auto">2h ago</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed line-clamp-1 italic">
+                        Leading the core infrastructure team for our next-generation cloud security platform...
+                    </p>
+</div>
+<!-- Job Card 2 -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 transition-all hover:shadow-xl hover:shadow-black/5 relative">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-surface-container-low rounded-xl flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Minimalist technology brand logo featuring abstract blue shapes on a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0DdqqVYNTcKj6p48qcaDCo2bK7weJIEiN-Ya9XiAlLWEA5TF40ciI1BDxbaNJd9DzsDW0DaQKJm_uPAIZ4aZw4esl8JrMQvK5qwaTyyoFLuC-ARkHH1BuV1v0bqYIW7QxNegmdwLQftvemsz6Db9ioifK74dX0RxcjnB56FH_Vk643jBhzhBfu-vWnVi-JuduRDhTGYZknmK1E2mMwtr_3qfom8dY69tsrxODSH7oT9MZV0jsOTZPfCKH2JxBQeFaZvrOTmnrwqc"/>
+</div>
+<div>
+<h4 class="font-bold text-lg tracking-tight headline leading-tight">VP of Growth</h4>
+<p class="text-primary font-semibold text-sm">FinEdge Global</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="bookmark" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+<button class="p-2 text-outline-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="close">close</span>
+</button>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="bg-surface-container text-outline text-[10px] font-bold px-3 py-1 rounded-full tracking-widest uppercase">REMOTE</span>
+<span class="bg-surface-container text-on-surface text-[10px] font-bold px-3 py-1 rounded-full tracking-widest uppercase">$180k - $220k</span>
+<span class="text-outline text-[10px] font-bold px-3 py-1 tracking-widest uppercase ml-auto">5h ago</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed line-clamp-1 italic">
+                        Directing global acquisition strategies across our fintech product suite...
+                    </p>
+</div>
+<!-- Job Card 3 -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 transition-all hover:shadow-xl hover:shadow-black/5 relative border-l-[4px] border-secondary">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-surface-container-low rounded-xl flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Corporate headquarters lobby with sleek design and professional reception area in soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3fcJjoNDzwgg_045-32h1kXw3WEux4-hiXXhEHSRaUqFvkJGwVyg5FSU6MPZbtInfHeJ-QQ64MiAdprkfe6hH4zpHFF0IOsC2hHNu-s6gv50JFLjOpcpEKVvqI8_k5Ny6mreqyuL536q2TNF2plM_SW9UOmFqlAiIVJlpjLNnOnpcWvZNRK_xaiT8MFYScz-N0jAa0W4GFZLX3zylodo5iXZna9qRC7QJfWq5GSgRCEtHDVRSzR4BI_g3EwOAuip-dOPM4-70rbw"/>
+</div>
+<div>
+<h4 class="font-bold text-lg tracking-tight headline leading-tight">Senior Product Manager</h4>
+<p class="text-primary font-semibold text-sm">Velocity AI</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-outline-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="bookmark">bookmark</span>
+</button>
+<button class="p-2 text-outline-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="close">close</span>
+</button>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="bg-surface-container text-outline text-[10px] font-bold px-3 py-1 rounded-full tracking-widest uppercase">REMOTE</span>
+<span class="bg-surface-container text-on-surface text-[10px] font-bold px-3 py-1 rounded-full tracking-widest uppercase">$160k - $195k</span>
+<span class="text-outline text-[10px] font-bold px-3 py-1 tracking-widest uppercase ml-auto">8h ago</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed line-clamp-1 italic">
+                        Own the roadmap for our conversational AI workflow automation platform...
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl flex justify-around items-center h-20 w-full px-4 shadow-[0_-8px_24px_rgba(25,28,29,0.06)] pb-safe">
+<button class="flex flex-col items-center justify-center bg-cyan-100/50 dark:bg-cyan-900/30 text-cyan-700 dark:text-cyan-300 rounded-2xl px-5 py-2 active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="search" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-600 px-5 py-2 hover:text-cyan-500 transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Saved</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-600 px-5 py-2 hover:text-cyan-500 transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Profile</span>
+</button>
+</nav>
+</body></html>

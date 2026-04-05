@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4a40e0;
+  --color-primary-dim: #3d30d4;
+  --color-primary-fixed: #9795ff;
+  --color-primary-fixed-dim: #8885ff;
+  --color-primary-container: #9795ff;
+  --color-on-primary: #f4f1ff;
+  --color-on-primary-container: #14007e;
+  --color-on-primary-fixed: #000000;
+  --color-on-primary-fixed-variant: #1a0099;
+
+  --color-secondary: #aa2c32;
+  --color-secondary-dim: #992027;
+  --color-secondary-fixed: #ffc3c0;
+  --color-secondary-fixed-dim: #ffafac;
+  --color-secondary-container: #ffc3c0;
+  --color-on-secondary: #ffefee;
+  --color-on-secondary-container: #8d1620;
+  --color-on-secondary-fixed: #6f0011;
+  --color-on-secondary-fixed-variant: #9a2128;
+
+  --color-tertiary: #4f6300;
+  --color-tertiary-dim: #445600;
+  --color-tertiary-fixed: #d3fe3e;
+  --color-tertiary-fixed-dim: #c5f02e;
+  --color-tertiary-container: #d3fe3e;
+  --color-on-tertiary: #e1ff83;
+  --color-on-tertiary-container: #4c6000;
+  --color-on-tertiary-fixed: #3c4c00;
+  --color-on-tertiary-fixed-variant: #556a00;
+
+  --color-error: #b41340;
+  --color-error-dim: #a70138;
+  --color-error-container: #f74b6d;
+  --color-on-error: #ffefef;
+  --color-on-error-container: #510017;
+
+  --color-background: #faf4ff;
+  --color-on-background: #32294f;
+
+  --color-surface: #faf4ff;
+  --color-surface-dim: #dacdff;
+  --color-surface-bright: #faf4ff;
+  --color-on-surface: #32294f;
+  --color-on-surface-variant: #5f557f;
+  --color-surface-variant: #e2d7ff;
+  --color-surface-tint: #4a40e0;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5eeff;
+  --color-surface-container: #ede4ff;
+  --color-surface-container-high: #e8deff;
+  --color-surface-container-highest: #e2d7ff;
+
+  --color-outline: #7b719c;
+  --color-outline-variant: #b2a6d5;
+  --color-inverse-surface: #10062d;
+  --color-inverse-on-surface: #a296c4;
+  --color-inverse-primary: #8582ff;
+
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --radius-default: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.label-font {
+  font-family: var(--font-label);
+}

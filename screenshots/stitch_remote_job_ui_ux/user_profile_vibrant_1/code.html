@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#8885ff",
+                    "surface-container-high": "#e8deff",
+                    "error": "#b41340",
+                    "inverse-primary": "#8582ff",
+                    "outline-variant": "#b2a6d5",
+                    "on-primary-fixed-variant": "#1a0099",
+                    "background": "#faf4ff",
+                    "on-error": "#ffefef",
+                    "on-tertiary-container": "#4c6000",
+                    "surface-bright": "#faf4ff",
+                    "inverse-on-surface": "#a296c4",
+                    "tertiary-container": "#d3fe3e",
+                    "tertiary-fixed": "#d3fe3e",
+                    "error-dim": "#a70138",
+                    "secondary": "#aa2c32",
+                    "on-primary-fixed": "#000000",
+                    "tertiary-dim": "#445600",
+                    "secondary-fixed": "#ffc3c0",
+                    "on-error-container": "#510017",
+                    "on-tertiary-fixed-variant": "#556a00",
+                    "surface-dim": "#dacdff",
+                    "primary-container": "#9795ff",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#f74b6d",
+                    "secondary-dim": "#992027",
+                    "surface-container-low": "#f5eeff",
+                    "surface-container-highest": "#e2d7ff",
+                    "on-surface": "#32294f",
+                    "on-secondary-container": "#8d1620",
+                    "outline": "#7b719c",
+                    "inverse-surface": "#10062d",
+                    "on-secondary-fixed": "#6f0011",
+                    "on-secondary": "#ffefee",
+                    "on-background": "#32294f",
+                    "surface-tint": "#4a40e0",
+                    "on-tertiary": "#e1ff83",
+                    "on-surface-variant": "#5f557f",
+                    "on-primary": "#f4f1ff",
+                    "secondary-fixed-dim": "#ffafac",
+                    "surface-container": "#ede4ff",
+                    "surface-variant": "#e2d7ff",
+                    "primary-dim": "#3d30d4",
+                    "on-secondary-fixed-variant": "#9a2128",
+                    "on-tertiary-fixed": "#3c4c00",
+                    "surface": "#faf4ff",
+                    "tertiary": "#4f6300",
+                    "on-primary-container": "#14007e",
+                    "tertiary-fixed-dim": "#c5f02e",
+                    "primary-fixed": "#9795ff",
+                    "secondary-container": "#ffc3c0",
+                    "primary": "#4a40e0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Manrope"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface min-h-screen pb-32">
+<!-- Top AppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#faf4ff]/80 dark:bg-[#32294f]/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(50,41,79,0.06)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#4a40e0] cursor-pointer" data-icon="menu">menu</span>
+<h1 class="text-lg font-black tracking-tighter text-[#4a40e0] dark:text-[#9795ff]">EXECUTIVE REMOTE</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container shadow-sm border-2 border-primary/20">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="Close-up professional portrait of a confident male executive with subtle smile, high-end studio lighting, soft neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO3nwznRyw7hs0jFd5cBsE3zxLvdGiLXzVp78fGKeUEvQcy4my6H2PGoGCnHPoJFCNC8G-KFa5Cc4G3QcZ5mtIecC694IvI1Fua0Gf-akT1C-ToKGlBwckfowR0tASbhmj9wxDunzSpsbLdqTVkmWPX4yw_oP4rH_9a2x8o6zUwqmKbCdMSNyYrrD8sh1So--y4_1CKqtsU3u7TRO5YVqUM50limJeXLo-AYV4LPYs2pzyX_yQC9yMnMRN_og6XO6wMz2FZOTf4U0"/>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto space-y-8">
+<!-- Hero Profile Section -->
+<section class="flex flex-col items-center text-center space-y-4">
+<div class="relative">
+<div class="w-32 h-32 rounded-3xl overflow-hidden shadow-2xl rotate-3">
+<img alt="Senior Product Architect" class="w-full h-full object-cover" data-alt="Professional headshot of a stylish male architect in a dark blazer, soft cinematic lighting, premium editorial aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsOauWR8zntNvSSTHrvY6F8yBOG2SVO6rq4Yw2y2yvQTF9Qi--utJ_ARN394nNY5WJrLUvl8akQVLNAxPMYA0DQl5F1ucDyNtVBRugfOnTyOq5YM6Zwu9Qb_060yvrEAqIvMRQaCDgThiHPcMSbxqDzDLGAqZzAWu4KEWNjPQTXgVSyyLInOYRPbQOXL2lspfJlEFNQRC-4ijCGcFfgJfPmbn7WpR8IKr8rUszF-fOjockXeXKy22lDtsudt05MeydZ6JyaomphNs"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-tertiary-container p-2 rounded-xl shadow-lg border-4 border-background">
+<span class="material-symbols-outlined text-on-tertiary-container text-xl" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="space-y-1">
+<h2 class="text-3xl font-extrabold tracking-tight text-on-surface">Julian Vane</h2>
+<p class="text-primary font-semibold tracking-wide uppercase text-sm">Senior Product Architect</p>
+</div>
+</section>
+<!-- Premium Status Card -->
+<section class="relative overflow-hidden bg-primary rounded-[2rem] p-8 text-on-primary shadow-xl">
+<!-- Decorative Background Element -->
+<div class="absolute top-0 right-0 w-48 h-48 bg-primary-container/20 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-32 h-32 bg-tertiary-container/10 rounded-full -ml-10 -mb-10 blur-2xl"></div>
+<div class="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+<div class="space-y-2">
+<div class="inline-flex items-center gap-2 bg-white/10 px-3 py-1 rounded-full backdrop-blur-md">
+<span class="material-symbols-outlined text-tertiary-container text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label text-xs font-bold tracking-widest uppercase">Elite Member</span>
+</div>
+<h3 class="text-2xl font-bold tracking-tight">Your executive search is prioritized.</h3>
+<p class="text-on-primary/70 text-sm max-w-xs">Access exclusive architectural roles before they hit the public market.</p>
+</div>
+<button class="bg-tertiary-container text-on-tertiary-container font-bold px-6 py-4 rounded-xl shadow-lg hover:scale-105 transition-transform active:scale-95 text-sm">
+                    Manage Subscription
+                </button>
+</div>
+</section>
+<!-- Bento Sections: Recent Activity & Settings -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Recent Activity -->
+<section class="bg-surface-container-low rounded-[2rem] p-6 space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold tracking-tight">Recent Activity</h3>
+<span class="material-symbols-outlined text-primary/40" data-icon="history">history</span>
+</div>
+<div class="space-y-4">
+<!-- Activity Item 1 -->
+<div class="group flex items-center gap-4 p-3 bg-surface-container-lowest rounded-2xl hover:shadow-md transition-shadow cursor-pointer">
+<div class="w-12 h-12 bg-surface-container-high rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="architecture">architecture</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-bold truncate">Lead Architect</p>
+<p class="font-label text-[10px] text-on-surface-variant uppercase tracking-wider">Applied 2d ago</p>
+</div>
+<span class="material-symbols-outlined text-primary/20 group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Activity Item 2 -->
+<div class="group flex items-center gap-4 p-3 bg-surface-container-lowest rounded-2xl hover:shadow-md transition-shadow cursor-pointer">
+<div class="w-12 h-12 bg-surface-container-high rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="apartment">apartment</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-bold truncate">Design Director</p>
+<p class="font-label text-[10px] text-on-surface-variant uppercase tracking-wider">Saved 4d ago</p>
+</div>
+<span class="material-symbols-outlined text-primary/20 group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Account Settings -->
+<section class="bg-surface-container-low rounded-[2rem] p-6 space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold tracking-tight">Account Settings</h3>
+<span class="material-symbols-outlined text-primary/40" data-icon="settings">settings</span>
+</div>
+<div class="space-y-2">
+<button class="w-full flex items-center justify-between p-4 rounded-2xl hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="person_outline">person_outline</span>
+<span class="text-sm font-semibold">Personal Info</span>
+</div>
+<span class="material-symbols-outlined text-primary/20" data-icon="arrow_forward_ios" style="font-size: 14px;">arrow_forward_ios</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 rounded-2xl hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="notifications">notifications</span>
+<span class="text-sm font-semibold">Job Alerts</span>
+</div>
+<span class="material-symbols-outlined text-primary/20" data-icon="arrow_forward_ios" style="font-size: 14px;">arrow_forward_ios</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 rounded-2xl hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="shield">shield</span>
+<span class="text-sm font-semibold">Security</span>
+</div>
+<span class="material-symbols-outlined text-primary/20" data-icon="arrow_forward_ios" style="font-size: 14px;">arrow_forward_ios</span>
+</button>
+</div>
+</section>
+</div>
+<!-- Logout Action -->
+<footer class="pt-8 flex flex-col items-center gap-6">
+<button class="flex items-center justify-center gap-2 text-error font-bold text-sm tracking-wide bg-error-container/10 w-full py-4 rounded-2xl hover:bg-error-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                Sign Out
+            </button>
+<p class="font-label text-[10px] text-on-surface-variant uppercase tracking-[0.2em]">Executive Remote v2.4.0</p>
+</footer>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-[#faf4ff]/80 dark:bg-[#32294f]/80 backdrop-blur-xl rounded-t-3xl shadow-[0_-10px_40px_rgba(50,41,79,0.04)]">
+<!-- Jobs Tab -->
+<a class="flex flex-col items-center justify-center text-[#4a40e0]/60 dark:text-[#9795ff]/60 px-5 py-2 hover:text-[#4a40e0] dark:hover:text-[#9795ff]" href="#">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span class="text-[11px] font-semibold Inter uppercase tracking-wider mt-1">Jobs</span>
+</a>
+<!-- Saved Tab -->
+<a class="flex flex-col items-center justify-center text-[#4a40e0]/60 dark:text-[#9795ff]/60 px-5 py-2 hover:text-[#4a40e0] dark:hover:text-[#9795ff]" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="text-[11px] font-semibold Inter uppercase tracking-wider mt-1">Saved</span>
+</a>
+<!-- Profile Tab (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-[#d3fe3e] text-[#32294f] rounded-2xl px-5 py-2 transition-all duration-300 scale-110" href="#">
+<span class="material-symbols-outlined active-icon" data-icon="person">person</span>
+<span class="text-[11px] font-semibold Inter uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+</body></html>
