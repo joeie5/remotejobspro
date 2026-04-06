@@ -7,3 +7,6 @@ python-dotenv
 google-generativeai
 lxml
 pyyaml
+fastapi
+uvicorn
+apscheduler
